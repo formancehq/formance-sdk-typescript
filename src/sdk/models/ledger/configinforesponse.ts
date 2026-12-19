@@ -9,6 +9,9 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { ConfigInfo, ConfigInfo$inboundSchema } from "./configinfo.js";
 
 export type ConfigInfoResponse = {
+  /**
+   * Configuration and version information for the ledger server
+   */
   data: ConfigInfo;
 };
 

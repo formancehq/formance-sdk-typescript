@@ -1,5 +1,7 @@
 # Config
 
+Configuration the ledger server is running with
+
 ## Example Usage
 
 ```typescript
@@ -17,4 +19,4 @@ let value: Config = {
 
 | Field                                                               | Type                                                                | Required                                                            | Description                                                         |
 | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| `storage`                                                           | [ledger.LedgerStorage](../../../sdk/models/ledger/ledgerstorage.md) | :heavy_check_mark:                                                  | N/A                                                                 |
+| `storage`                                                           | [ledger.LedgerStorage](../../../sdk/models/ledger/ledgerstorage.md) | :heavy_check_mark:                                                  | Storage backend the ledgers are held in                             |

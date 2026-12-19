@@ -18,9 +18,7 @@ let value: V2InsertSchemaRequest = {
     },
     queries: {
       "key": {
-        params: {
-          resource: "transactions",
-        },
+        resource: "transactions",
       },
     },
   },
