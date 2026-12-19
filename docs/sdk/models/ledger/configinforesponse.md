@@ -23,4 +23,4 @@ let value: ConfigInfoResponse = {
 
 | Field                                                         | Type                                                          | Required                                                      | Description                                                   |
 | ------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------- |
-| `data`                                                        | [ledger.ConfigInfo](../../../sdk/models/ledger/configinfo.md) | :heavy_check_mark:                                            | N/A                                                           |
+| `data`                                                        | [ledger.ConfigInfo](../../../sdk/models/ledger/configinfo.md) | :heavy_check_mark:                                            | Configuration and version information for the ledger server   |
