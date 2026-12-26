@@ -2,8 +2,8 @@ speakeasyVersion: 1.770.0
 sources:
     stacks-source:
         sourceNamespace: stacks-source
-        sourceRevisionDigest: sha256:679908f739f94c3a57c5b8e1428819c080389407bbfedb672bce50ee71a8a9fc
-        sourceBlobDigest: sha256:2eb94c753be5385743f7b8adec126e82d81a7a2d65bf8dfbd179cda660d66bd2
+        sourceRevisionDigest: sha256:702353fa8959b2dd2fde811927a56ace9452f8a7c614d9aac71e805f59d1a6e2
+        sourceBlobDigest: sha256:b4903a0c81564eb622fcb5d389d846ec37cb35721fbb50679efb5c404915f397
         tags:
             - latest
             - SDK_VERSION
@@ -11,10 +11,10 @@ targets:
     formance-sdk-typescript:
         source: stacks-source
         sourceNamespace: stacks-source
-        sourceRevisionDigest: sha256:679908f739f94c3a57c5b8e1428819c080389407bbfedb672bce50ee71a8a9fc
-        sourceBlobDigest: sha256:2eb94c753be5385743f7b8adec126e82d81a7a2d65bf8dfbd179cda660d66bd2
+        sourceRevisionDigest: sha256:702353fa8959b2dd2fde811927a56ace9452f8a7c614d9aac71e805f59d1a6e2
+        sourceBlobDigest: sha256:b4903a0c81564eb622fcb5d389d846ec37cb35721fbb50679efb5c404915f397
         codeSamplesNamespace: stacks-source-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:36968ea4ca770a20828dad0a7f95a78a438e87d6e24a8fcb865362c8c398b6dc
+        codeSamplesRevisionDigest: sha256:b7aa2d8425215451cbda56c14ce66d2879831d8a723bd72edfe0511e160729ac
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: 1.770.0

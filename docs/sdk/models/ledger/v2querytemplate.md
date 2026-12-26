@@ -1,23 +1,55 @@
 # V2QueryTemplate
 
-## Example Usage
+A query template. `resource` selects which parameters apply.
+
+
+## Supported Types
+
+### `ledger.V2AccountQueryTemplate`
 
 ```typescript
-import { V2QueryTemplate } from "@formance/formance-sdk/sdk/models/ledger";
-
-let value: V2QueryTemplate = {
+const value: ledger.V2AccountQueryTemplate = {
   params: {
-    resource: "transactions",
+    pageSize: 100,
+    sort: "id:desc",
   },
+  resource: "accounts",
 };
 ```
 
-## Fields
+### `ledger.V2LogQueryTemplate`
 
-| Field                                                                                         | Type                                                                                          | Required                                                                                      | Description                                                                                   |
-| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| `body`                                                                                        | Record<string, *any*>                                                                         | :heavy_minus_sign:                                                                            | N/A                                                                                           |
-| `description`                                                                                 | *string*                                                                                      | :heavy_minus_sign:                                                                            | N/A                                                                                           |
-| `params`                                                                                      | *ledger.V2QueryParams*                                                                        | :heavy_minus_sign:                                                                            | N/A                                                                                           |
-| `resource`                                                                                    | [ledger.V2QueryResource](../../../sdk/models/ledger/v2queryresource.md)                       | :heavy_minus_sign:                                                                            | N/A                                                                                           |
-| `vars`                                                                                        | Record<string, [ledger.V2QueryTemplateVar](../../../sdk/models/ledger/v2querytemplatevar.md)> | :heavy_minus_sign:                                                                            | N/A                                                                                           |
+```typescript
+const value: ledger.V2LogQueryTemplate = {
+  params: {
+    pageSize: 100,
+    sort: "id:desc",
+  },
+  resource: "logs",
+};
+```
+
+### `ledger.V2TransactionQueryTemplate`
+
+```typescript
+const value: ledger.V2TransactionQueryTemplate = {
+  params: {
+    pageSize: 100,
+    sort: "id:desc",
+  },
+  resource: "transactions",
+};
+```
+
+### `ledger.V2VolumeQueryTemplate`
+
+```typescript
+const value: ledger.V2VolumeQueryTemplate = {
+  params: {
+    pageSize: 100,
+    sort: "id:desc",
+  },
+  resource: "volumes",
+};
+```
+

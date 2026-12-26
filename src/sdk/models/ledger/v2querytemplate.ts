@@ -7,64 +7,68 @@ import { safeParse } from "../../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import {
-  V2QueryParams,
-  V2QueryParams$inboundSchema,
-  V2QueryParams$Outbound,
-  V2QueryParams$outboundSchema,
-} from "./v2queryparams.js";
+  V2AccountQueryTemplate,
+  V2AccountQueryTemplate$inboundSchema,
+  V2AccountQueryTemplate$Outbound,
+  V2AccountQueryTemplate$outboundSchema,
+} from "./v2accountquerytemplate.js";
 import {
-  V2QueryResource,
-  V2QueryResource$inboundSchema,
-  V2QueryResource$outboundSchema,
-} from "./v2queryresource.js";
+  V2LogQueryTemplate,
+  V2LogQueryTemplate$inboundSchema,
+  V2LogQueryTemplate$Outbound,
+  V2LogQueryTemplate$outboundSchema,
+} from "./v2logquerytemplate.js";
 import {
-  V2QueryTemplateVar,
-  V2QueryTemplateVar$inboundSchema,
-  V2QueryTemplateVar$Outbound,
-  V2QueryTemplateVar$outboundSchema,
-} from "./v2querytemplatevar.js";
+  V2TransactionQueryTemplate,
+  V2TransactionQueryTemplate$inboundSchema,
+  V2TransactionQueryTemplate$Outbound,
+  V2TransactionQueryTemplate$outboundSchema,
+} from "./v2transactionquerytemplate.js";
+import {
+  V2VolumeQueryTemplate,
+  V2VolumeQueryTemplate$inboundSchema,
+  V2VolumeQueryTemplate$Outbound,
+  V2VolumeQueryTemplate$outboundSchema,
+} from "./v2volumequerytemplate.js";
 
-export type V2QueryTemplate = {
-  body?: { [k: string]: any } | undefined;
-  description?: string | undefined;
-  params?: V2QueryParams | undefined;
-  resource?: V2QueryResource | undefined;
-  vars?: { [k: string]: V2QueryTemplateVar } | undefined;
-};
+/**
+ * A query template. `resource` selects which parameters apply.
+ */
+export type V2QueryTemplate =
+  | V2AccountQueryTemplate
+  | V2LogQueryTemplate
+  | V2TransactionQueryTemplate
+  | V2VolumeQueryTemplate;
 
 /** @internal */
 export const V2QueryTemplate$inboundSchema: z.ZodType<
   V2QueryTemplate,
   z.ZodTypeDef,
   unknown
-> = z.object({
-  body: z.record(z.any()).optional(),
-  description: z.string().optional(),
-  params: V2QueryParams$inboundSchema.optional(),
-  resource: V2QueryResource$inboundSchema.optional(),
-  vars: z.record(V2QueryTemplateVar$inboundSchema).optional(),
-});
+> = z.union([
+  V2AccountQueryTemplate$inboundSchema,
+  V2LogQueryTemplate$inboundSchema,
+  V2TransactionQueryTemplate$inboundSchema,
+  V2VolumeQueryTemplate$inboundSchema,
+]);
 /** @internal */
-export type V2QueryTemplate$Outbound = {
-  body?: { [k: string]: any } | undefined;
-  description?: string | undefined;
-  params?: V2QueryParams$Outbound | undefined;
-  resource?: string | undefined;
-  vars?: { [k: string]: V2QueryTemplateVar$Outbound } | undefined;
-};
+export type V2QueryTemplate$Outbound =
+  | V2AccountQueryTemplate$Outbound
+  | V2LogQueryTemplate$Outbound
+  | V2TransactionQueryTemplate$Outbound
+  | V2VolumeQueryTemplate$Outbound;
 
 /** @internal */
 export const V2QueryTemplate$outboundSchema: z.ZodType<
   V2QueryTemplate$Outbound,
   z.ZodTypeDef,
   V2QueryTemplate
-> = z.object({
-  body: z.record(z.any()).optional(),
-  description: z.string().optional(),
-  params: V2QueryParams$outboundSchema.optional(),
-  resource: V2QueryResource$outboundSchema.optional(),
-  vars: z.record(V2QueryTemplateVar$outboundSchema).optional(),
-});
+> = z.union([
+  V2AccountQueryTemplate$outboundSchema,
+  V2LogQueryTemplate$outboundSchema,
+  V2TransactionQueryTemplate$outboundSchema,
+  V2VolumeQueryTemplate$outboundSchema,
+]);
 
 export function v2QueryTemplateToJSON(
   v2QueryTemplate: V2QueryTemplate,

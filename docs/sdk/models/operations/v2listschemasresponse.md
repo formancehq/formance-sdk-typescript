@@ -7,7 +7,7 @@ import { V2ListSchemasResponse } from "@formance/formance-sdk/sdk/models/operati
 
 let value: V2ListSchemasResponse = {
   contentType: "<value>",
-  statusCode: 341567,
+  statusCode: 12363,
 };
 ```
 

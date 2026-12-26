@@ -7,27 +7,24 @@ import { safeParse } from "../../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
-export type QueryTemplateVolumeParams = {
+/**
+ * Parameters applied when running a query template
+ */
+export type V2QueryParams = {
   /**
-   * Parameter used in pagination requests. Maximum page size is set to 15.
-   *
-   * @remarks
-   * Set to the value of next for the next page of results.
-   * Set to the value of previous for the previous page of results.
-   * No other parameters can be set when this parameter is set.
+   * Upper bound of the time window the query covers
    */
-  cursor?: string | undefined;
-  expand?: string | undefined;
-  groupBy?: number | undefined;
-  insertionDate?: boolean | undefined;
+  endTime?: Date | undefined;
+  /**
+   * Additional data to include in the response, such as volumes
+   */
+  expand?: Array<string> | undefined;
   /**
    * The maximum number of results to return per page.
    *
    * @remarks
    */
   pageSize?: number | undefined;
-  pit?: Date | undefined;
-  resource: "volumes";
   /**
    * Sort results using a field name and order (ascending or descending).
    *
@@ -35,355 +32,47 @@ export type QueryTemplateVolumeParams = {
    * Format: `<field>:<order>`, where `<field>` is the field name and `<order>` is either `asc` or `desc`.
    */
   sort?: string | undefined;
+  /**
+   * Lower bound of the time window the query covers
+   */
+  startTime?: Date | undefined;
 };
-
-export type QueryTemplateLogParams = {
-  /**
-   * Parameter used in pagination requests. Maximum page size is set to 15.
-   *
-   * @remarks
-   * Set to the value of next for the next page of results.
-   * Set to the value of previous for the previous page of results.
-   * No other parameters can be set when this parameter is set.
-   */
-  cursor?: string | undefined;
-  expand?: string | undefined;
-  /**
-   * The maximum number of results to return per page.
-   *
-   * @remarks
-   */
-  pageSize?: number | undefined;
-  pit?: Date | undefined;
-  resource: "logs";
-  /**
-   * Sort results using a field name and order (ascending or descending).
-   *
-   * @remarks
-   * Format: `<field>:<order>`, where `<field>` is the field name and `<order>` is either `asc` or `desc`.
-   */
-  sort?: string | undefined;
-};
-
-export type QueryTemplateTransactionParams = {
-  /**
-   * Parameter used in pagination requests. Maximum page size is set to 15.
-   *
-   * @remarks
-   * Set to the value of next for the next page of results.
-   * Set to the value of previous for the previous page of results.
-   * No other parameters can be set when this parameter is set.
-   */
-  cursor?: string | undefined;
-  expand?: string | undefined;
-  /**
-   * The maximum number of results to return per page.
-   *
-   * @remarks
-   */
-  pageSize?: number | undefined;
-  pit?: Date | undefined;
-  resource: "transactions";
-  /**
-   * Sort results using a field name and order (ascending or descending).
-   *
-   * @remarks
-   * Format: `<field>:<order>`, where `<field>` is the field name and `<order>` is either `asc` or `desc`.
-   */
-  sort?: string | undefined;
-};
-
-export type QueryTemplateAccountParams = {
-  /**
-   * Parameter used in pagination requests. Maximum page size is set to 15.
-   *
-   * @remarks
-   * Set to the value of next for the next page of results.
-   * Set to the value of previous for the previous page of results.
-   * No other parameters can be set when this parameter is set.
-   */
-  cursor?: string | undefined;
-  expand?: string | undefined;
-  /**
-   * The maximum number of results to return per page.
-   *
-   * @remarks
-   */
-  pageSize?: number | undefined;
-  pit?: Date | undefined;
-  resource: "accounts";
-  /**
-   * Sort results using a field name and order (ascending or descending).
-   *
-   * @remarks
-   * Format: `<field>:<order>`, where `<field>` is the field name and `<order>` is either `asc` or `desc`.
-   */
-  sort?: string | undefined;
-};
-
-export type V2QueryParams =
-  | QueryTemplateAccountParams
-  | QueryTemplateTransactionParams
-  | QueryTemplateLogParams
-  | QueryTemplateVolumeParams;
-
-/** @internal */
-export const QueryTemplateVolumeParams$inboundSchema: z.ZodType<
-  QueryTemplateVolumeParams,
-  z.ZodTypeDef,
-  unknown
-> = z.object({
-  cursor: z.string().optional(),
-  expand: z.string().optional(),
-  groupBy: z.number().int().optional(),
-  insertionDate: z.boolean().optional(),
-  pageSize: z.number().int().optional(),
-  pit: z.string().datetime({ offset: true }).transform(v => new Date(v))
-    .optional(),
-  resource: z.literal("volumes"),
-  sort: z.string().optional(),
-});
-/** @internal */
-export type QueryTemplateVolumeParams$Outbound = {
-  cursor?: string | undefined;
-  expand?: string | undefined;
-  groupBy?: number | undefined;
-  insertionDate?: boolean | undefined;
-  pageSize?: number | undefined;
-  pit?: string | undefined;
-  resource: "volumes";
-  sort?: string | undefined;
-};
-
-/** @internal */
-export const QueryTemplateVolumeParams$outboundSchema: z.ZodType<
-  QueryTemplateVolumeParams$Outbound,
-  z.ZodTypeDef,
-  QueryTemplateVolumeParams
-> = z.object({
-  cursor: z.string().optional(),
-  expand: z.string().optional(),
-  groupBy: z.number().int().optional(),
-  insertionDate: z.boolean().optional(),
-  pageSize: z.number().int().optional(),
-  pit: z.date().transform(v => v.toISOString()).optional(),
-  resource: z.literal("volumes"),
-  sort: z.string().optional(),
-});
-
-export function queryTemplateVolumeParamsToJSON(
-  queryTemplateVolumeParams: QueryTemplateVolumeParams,
-): string {
-  return JSON.stringify(
-    QueryTemplateVolumeParams$outboundSchema.parse(queryTemplateVolumeParams),
-  );
-}
-export function queryTemplateVolumeParamsFromJSON(
-  jsonString: string,
-): SafeParseResult<QueryTemplateVolumeParams, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => QueryTemplateVolumeParams$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'QueryTemplateVolumeParams' from JSON`,
-  );
-}
-
-/** @internal */
-export const QueryTemplateLogParams$inboundSchema: z.ZodType<
-  QueryTemplateLogParams,
-  z.ZodTypeDef,
-  unknown
-> = z.object({
-  cursor: z.string().optional(),
-  expand: z.string().optional(),
-  pageSize: z.number().int().optional(),
-  pit: z.string().datetime({ offset: true }).transform(v => new Date(v))
-    .optional(),
-  resource: z.literal("logs"),
-  sort: z.string().optional(),
-});
-/** @internal */
-export type QueryTemplateLogParams$Outbound = {
-  cursor?: string | undefined;
-  expand?: string | undefined;
-  pageSize?: number | undefined;
-  pit?: string | undefined;
-  resource: "logs";
-  sort?: string | undefined;
-};
-
-/** @internal */
-export const QueryTemplateLogParams$outboundSchema: z.ZodType<
-  QueryTemplateLogParams$Outbound,
-  z.ZodTypeDef,
-  QueryTemplateLogParams
-> = z.object({
-  cursor: z.string().optional(),
-  expand: z.string().optional(),
-  pageSize: z.number().int().optional(),
-  pit: z.date().transform(v => v.toISOString()).optional(),
-  resource: z.literal("logs"),
-  sort: z.string().optional(),
-});
-
-export function queryTemplateLogParamsToJSON(
-  queryTemplateLogParams: QueryTemplateLogParams,
-): string {
-  return JSON.stringify(
-    QueryTemplateLogParams$outboundSchema.parse(queryTemplateLogParams),
-  );
-}
-export function queryTemplateLogParamsFromJSON(
-  jsonString: string,
-): SafeParseResult<QueryTemplateLogParams, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => QueryTemplateLogParams$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'QueryTemplateLogParams' from JSON`,
-  );
-}
-
-/** @internal */
-export const QueryTemplateTransactionParams$inboundSchema: z.ZodType<
-  QueryTemplateTransactionParams,
-  z.ZodTypeDef,
-  unknown
-> = z.object({
-  cursor: z.string().optional(),
-  expand: z.string().optional(),
-  pageSize: z.number().int().optional(),
-  pit: z.string().datetime({ offset: true }).transform(v => new Date(v))
-    .optional(),
-  resource: z.literal("transactions"),
-  sort: z.string().optional(),
-});
-/** @internal */
-export type QueryTemplateTransactionParams$Outbound = {
-  cursor?: string | undefined;
-  expand?: string | undefined;
-  pageSize?: number | undefined;
-  pit?: string | undefined;
-  resource: "transactions";
-  sort?: string | undefined;
-};
-
-/** @internal */
-export const QueryTemplateTransactionParams$outboundSchema: z.ZodType<
-  QueryTemplateTransactionParams$Outbound,
-  z.ZodTypeDef,
-  QueryTemplateTransactionParams
-> = z.object({
-  cursor: z.string().optional(),
-  expand: z.string().optional(),
-  pageSize: z.number().int().optional(),
-  pit: z.date().transform(v => v.toISOString()).optional(),
-  resource: z.literal("transactions"),
-  sort: z.string().optional(),
-});
-
-export function queryTemplateTransactionParamsToJSON(
-  queryTemplateTransactionParams: QueryTemplateTransactionParams,
-): string {
-  return JSON.stringify(
-    QueryTemplateTransactionParams$outboundSchema.parse(
-      queryTemplateTransactionParams,
-    ),
-  );
-}
-export function queryTemplateTransactionParamsFromJSON(
-  jsonString: string,
-): SafeParseResult<QueryTemplateTransactionParams, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => QueryTemplateTransactionParams$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'QueryTemplateTransactionParams' from JSON`,
-  );
-}
-
-/** @internal */
-export const QueryTemplateAccountParams$inboundSchema: z.ZodType<
-  QueryTemplateAccountParams,
-  z.ZodTypeDef,
-  unknown
-> = z.object({
-  cursor: z.string().optional(),
-  expand: z.string().optional(),
-  pageSize: z.number().int().optional(),
-  pit: z.string().datetime({ offset: true }).transform(v => new Date(v))
-    .optional(),
-  resource: z.literal("accounts"),
-  sort: z.string().optional(),
-});
-/** @internal */
-export type QueryTemplateAccountParams$Outbound = {
-  cursor?: string | undefined;
-  expand?: string | undefined;
-  pageSize?: number | undefined;
-  pit?: string | undefined;
-  resource: "accounts";
-  sort?: string | undefined;
-};
-
-/** @internal */
-export const QueryTemplateAccountParams$outboundSchema: z.ZodType<
-  QueryTemplateAccountParams$Outbound,
-  z.ZodTypeDef,
-  QueryTemplateAccountParams
-> = z.object({
-  cursor: z.string().optional(),
-  expand: z.string().optional(),
-  pageSize: z.number().int().optional(),
-  pit: z.date().transform(v => v.toISOString()).optional(),
-  resource: z.literal("accounts"),
-  sort: z.string().optional(),
-});
-
-export function queryTemplateAccountParamsToJSON(
-  queryTemplateAccountParams: QueryTemplateAccountParams,
-): string {
-  return JSON.stringify(
-    QueryTemplateAccountParams$outboundSchema.parse(queryTemplateAccountParams),
-  );
-}
-export function queryTemplateAccountParamsFromJSON(
-  jsonString: string,
-): SafeParseResult<QueryTemplateAccountParams, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => QueryTemplateAccountParams$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'QueryTemplateAccountParams' from JSON`,
-  );
-}
 
 /** @internal */
 export const V2QueryParams$inboundSchema: z.ZodType<
   V2QueryParams,
   z.ZodTypeDef,
   unknown
-> = z.union([
-  z.lazy(() => QueryTemplateAccountParams$inboundSchema),
-  z.lazy(() => QueryTemplateTransactionParams$inboundSchema),
-  z.lazy(() => QueryTemplateLogParams$inboundSchema),
-  z.lazy(() => QueryTemplateVolumeParams$inboundSchema),
-]);
+> = z.object({
+  endTime: z.string().datetime({ offset: true }).transform(v => new Date(v))
+    .optional(),
+  expand: z.array(z.string()).optional(),
+  pageSize: z.number().int().optional(),
+  sort: z.string().optional(),
+  startTime: z.string().datetime({ offset: true }).transform(v => new Date(v))
+    .optional(),
+});
 /** @internal */
-export type V2QueryParams$Outbound =
-  | QueryTemplateAccountParams$Outbound
-  | QueryTemplateTransactionParams$Outbound
-  | QueryTemplateLogParams$Outbound
-  | QueryTemplateVolumeParams$Outbound;
+export type V2QueryParams$Outbound = {
+  endTime?: string | undefined;
+  expand?: Array<string> | undefined;
+  pageSize?: number | undefined;
+  sort?: string | undefined;
+  startTime?: string | undefined;
+};
 
 /** @internal */
 export const V2QueryParams$outboundSchema: z.ZodType<
   V2QueryParams$Outbound,
   z.ZodTypeDef,
   V2QueryParams
-> = z.union([
-  z.lazy(() => QueryTemplateAccountParams$outboundSchema),
-  z.lazy(() => QueryTemplateTransactionParams$outboundSchema),
-  z.lazy(() => QueryTemplateLogParams$outboundSchema),
-  z.lazy(() => QueryTemplateVolumeParams$outboundSchema),
-]);
+> = z.object({
+  endTime: z.date().transform(v => v.toISOString()).optional(),
+  expand: z.array(z.string()).optional(),
+  pageSize: z.number().int().optional(),
+  sort: z.string().optional(),
+  startTime: z.date().transform(v => v.toISOString()).optional(),
+});
 
 export function v2QueryParamsToJSON(v2QueryParams: V2QueryParams): string {
   return JSON.stringify(V2QueryParams$outboundSchema.parse(v2QueryParams));

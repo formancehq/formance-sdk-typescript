@@ -21,9 +21,7 @@ let value: V2LogDataInsertedSchema = {
     createdAt: new Date("2023-01-01T00:00:00Z"),
     queries: {
       "key": {
-        params: {
-          resource: "transactions",
-        },
+        resource: "volumes",
       },
     },
     version: "v1.0.0",

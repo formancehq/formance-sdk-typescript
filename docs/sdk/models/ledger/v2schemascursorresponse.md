@@ -21,9 +21,7 @@ let value: V2SchemasCursorResponse = {
         createdAt: new Date("2023-01-01T00:00:00Z"),
         queries: {
           "key": {
-            params: {
-              resource: "transactions",
-            },
+            resource: "transactions",
           },
         },
         version: "v1.0.0",
@@ -31,7 +29,7 @@ let value: V2SchemasCursorResponse = {
     ],
     hasMore: false,
     next: "aW0gdmVuaWFtLCBxdWlzIG5vc3RydWQ=",
-    pageSize: 754449,
+    pageSize: 341567,
     previous: "YXVsdCBhbmQgYSBtYXhpbXVtIG1heF9yZXN1bHRzLol=",
   },
 };
@@ -41,4 +39,4 @@ let value: V2SchemasCursorResponse = {
 
 | Field                                                                   | Type                                                                    | Required                                                                | Description                                                             |
 | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| `cursor`                                                                | [ledger.V2SchemasCursor](../../../sdk/models/ledger/v2schemascursor.md) | :heavy_check_mark:                                                      | N/A                                                                     |
+| `cursor`                                                                | [ledger.V2SchemasCursor](../../../sdk/models/ledger/v2schemascursor.md) | :heavy_check_mark:                                                      | Paginated cursor over the ledger's schemas                              |
