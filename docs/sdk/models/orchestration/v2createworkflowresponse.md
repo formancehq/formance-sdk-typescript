@@ -15,9 +15,9 @@ let value: V2CreateWorkflowResponse = {
         {},
       ],
     },
-    createdAt: new Date("2025-12-15T04:22:54.021Z"),
+    createdAt: new Date("2026-12-15T12:44:33.497Z"),
     id: "<id>",
-    updatedAt: new Date("2025-02-07T04:15:31.810Z"),
+    updatedAt: new Date("2026-02-07T19:25:48.478Z"),
   },
 };
 ```
@@ -26,4 +26,4 @@ let value: V2CreateWorkflowResponse = {
 
 | Field                                                                       | Type                                                                        | Required                                                                    | Description                                                                 |
 | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| `data`                                                                      | [orchestration.V2Workflow](../../../sdk/models/orchestration/v2workflow.md) | :heavy_check_mark:                                                          | N/A                                                                         |
+| `data`                                                                      | [orchestration.V2Workflow](../../../sdk/models/orchestration/v2workflow.md) | :heavy_check_mark:                                                          | A workflow definition and the stages it runs                                |

@@ -8,7 +8,7 @@ A named group of accounts whose balances are aggregated together
 import { V3Pool } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3Pool = {
-  createdAt: new Date("2025-07-30T19:16:55.222Z"),
+  createdAt: new Date("2026-07-31T06:39:04.588Z"),
   id: "<id>",
   name: "<value>",
   poolAccounts: [

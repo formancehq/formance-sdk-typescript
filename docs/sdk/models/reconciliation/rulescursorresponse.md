@@ -11,7 +11,7 @@ let value: RulesCursorResponse = {
   cursor: {
     data: [
       {
-        createdAt: new Date("2026-01-07T08:39:00.779Z"),
+        createdAt: new Date("2027-01-07T16:30:13.096Z"),
         enabled: false,
         id: "bf683748-e3b9-4e14-b327-8f5bf5745fd5",
         name: "<value>",
@@ -26,7 +26,7 @@ let value: RulesCursorResponse = {
         templateSpec: {
           "key": "<value>",
         },
-        updatedAt: new Date("2024-05-10T13:28:41.512Z"),
+        updatedAt: new Date("2025-05-11T10:37:09.066Z"),
       },
     ],
     hasMore: false,
@@ -39,4 +39,4 @@ let value: RulesCursorResponse = {
 
 | Field                                                                                                       | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
 | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `cursor`                                                                                                    | [reconciliation.RulesCursorResponseCursor](../../../sdk/models/reconciliation/rulescursorresponsecursor.md) | :heavy_check_mark:                                                                                          | N/A                                                                                                         |
+| `cursor`                                                                                                    | [reconciliation.RulesCursorResponseCursor](../../../sdk/models/reconciliation/rulescursorresponsecursor.md) | :heavy_check_mark:                                                                                          | Paginated cursor wrapping the list of rules                                                                 |

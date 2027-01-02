@@ -11,11 +11,11 @@ let value: TasksCursorCursor = {
   data: [
     {
       connectorID: "<id>",
-      createdAt: new Date("2024-11-10T01:47:54.767Z"),
+      createdAt: new Date("2025-11-10T18:55:15.575Z"),
       descriptor: {},
       id: "58d374f2-992c-450d-ab1d-d6bde271d329",
       status: "PENDING",
-      updatedAt: new Date("2024-05-05T10:16:45.820Z"),
+      updatedAt: new Date("2025-05-06T07:31:58.041Z"),
     },
   ],
   hasMore: false,

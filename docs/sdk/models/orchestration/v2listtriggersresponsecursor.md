@@ -1,5 +1,7 @@
 # V2ListTriggersResponseCursor
 
+Paginated cursor wrapping the list of triggers
+
 ## Example Usage
 
 ```typescript
@@ -8,7 +10,7 @@ import { V2ListTriggersResponseCursor } from "@formance/formance-sdk/sdk/models/
 let value: V2ListTriggersResponseCursor = {
   data: [
     {
-      createdAt: new Date("2026-07-25T14:03:42.462Z"),
+      createdAt: new Date("2027-07-25T17:33:09.412Z"),
       event: "<value>",
       id: "<id>",
       workflowID: "<id>",

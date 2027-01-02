@@ -7,10 +7,10 @@ import { V2RunWorkflowResponse } from "@formance/formance-sdk/sdk/models/orchest
 
 let value: V2RunWorkflowResponse = {
   data: {
-    createdAt: new Date("2024-11-03T15:17:55.065Z"),
+    createdAt: new Date("2025-11-04T08:33:43.354Z"),
     id: "<id>",
     terminated: false,
-    updatedAt: new Date("2025-03-21T07:14:48.236Z"),
+    updatedAt: new Date("2026-03-21T21:29:44.141Z"),
     workflowID: "<id>",
   },
 };
@@ -20,4 +20,4 @@ let value: V2RunWorkflowResponse = {
 
 | Field                                                                                       | Type                                                                                        | Required                                                                                    | Description                                                                                 |
 | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| `data`                                                                                      | [orchestration.V2WorkflowInstance](../../../sdk/models/orchestration/v2workflowinstance.md) | :heavy_check_mark:                                                                          | N/A                                                                                         |
+| `data`                                                                                      | [orchestration.V2WorkflowInstance](../../../sdk/models/orchestration/v2workflowinstance.md) | :heavy_check_mark:                                                                          | One run of a workflow, tracking its per-stage progress                                      |

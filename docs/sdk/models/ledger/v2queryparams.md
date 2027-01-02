@@ -1,49 +1,24 @@
 # V2QueryParams
 
+Parameters applied when running a query template
 
-## Supported Types
-
-### `ledger.QueryTemplateAccountParams`
+## Example Usage
 
 ```typescript
-const value: ledger.QueryTemplateAccountParams = {
-  cursor: "aHR0cHM6Ly9nLnBhZ2UvTmVrby1SYW1lbj9zaGFyZQ==",
+import { V2QueryParams } from "@formance/formance-sdk/sdk/models/ledger";
+
+let value: V2QueryParams = {
   pageSize: 100,
-  resource: "accounts",
   sort: "id:desc",
 };
 ```
 
-### `ledger.QueryTemplateTransactionParams`
+## Fields
 
-```typescript
-const value: ledger.QueryTemplateTransactionParams = {
-  cursor: "aHR0cHM6Ly9nLnBhZ2UvTmVrby1SYW1lbj9zaGFyZQ==",
-  pageSize: 100,
-  resource: "transactions",
-  sort: "id:desc",
-};
-```
-
-### `ledger.QueryTemplateLogParams`
-
-```typescript
-const value: ledger.QueryTemplateLogParams = {
-  cursor: "aHR0cHM6Ly9nLnBhZ2UvTmVrby1SYW1lbj9zaGFyZQ==",
-  pageSize: 100,
-  resource: "logs",
-  sort: "id:desc",
-};
-```
-
-### `ledger.QueryTemplateVolumeParams`
-
-```typescript
-const value: ledger.QueryTemplateVolumeParams = {
-  cursor: "aHR0cHM6Ly9nLnBhZ2UvTmVrby1SYW1lbj9zaGFyZQ==",
-  pageSize: 100,
-  resource: "volumes",
-  sort: "id:desc",
-};
-```
-
+| Field                                                                                                                                                                       | Type                                                                                                                                                                        | Required                                                                                                                                                                    | Description                                                                                                                                                                 | Example                                                                                                                                                                     |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `endTime`                                                                                                                                                                   | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)                                                                               | :heavy_minus_sign:                                                                                                                                                          | Upper bound of the time window the query covers                                                                                                                             |                                                                                                                                                                             |
+| `expand`                                                                                                                                                                    | *string*[]                                                                                                                                                                  | :heavy_minus_sign:                                                                                                                                                          | Additional data to include in the response, such as volumes                                                                                                                 |                                                                                                                                                                             |
+| `pageSize`                                                                                                                                                                  | *number*                                                                                                                                                                    | :heavy_minus_sign:                                                                                                                                                          | The maximum number of results to return per page.<br/>                                                                                                                      | 100                                                                                                                                                                         |
+| `sort`                                                                                                                                                                      | *string*                                                                                                                                                                    | :heavy_minus_sign:                                                                                                                                                          | Sort results using a field name and order (ascending or descending).<br/>Format: `<field>:<order>`, where `<field>` is the field name and `<order>` is either `asc` or `desc`.<br/> | id:desc                                                                                                                                                                     |
+| `startTime`                                                                                                                                                                 | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)                                                                               | :heavy_minus_sign:                                                                                                                                                          | Lower bound of the time window the query covers                                                                                                                             |                                                                                                                                                                             |

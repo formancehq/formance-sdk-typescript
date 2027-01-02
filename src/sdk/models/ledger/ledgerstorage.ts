@@ -7,8 +7,17 @@ import { safeParse } from "../../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * Storage backend the ledgers are held in
+ */
 export type LedgerStorage = {
+  /**
+   * Name of the storage driver backing the ledgers
+   */
   driver: string;
+  /**
+   * Names of the ledgers held in this storage backend
+   */
   ledgers: Array<string>;
 };
 

@@ -10,7 +10,7 @@ let value: V2Exporter = {
     "key": "<value>",
     "key1": "<value>",
   },
-  createdAt: new Date("2025-01-11T12:26:44.794Z"),
+  createdAt: new Date("2026-01-12T04:12:03.038Z"),
   driver: "<value>",
   id: "<id>",
 };
@@ -20,7 +20,7 @@ let value: V2Exporter = {
 
 | Field                                                                                         | Type                                                                                          | Required                                                                                      | Description                                                                                   |
 | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| `config`                                                                                      | Record<string, *any*>                                                                         | :heavy_check_mark:                                                                            | N/A                                                                                           |
+| `config`                                                                                      | Record<string, *any*>                                                                         | :heavy_check_mark:                                                                            | Driver-specific configuration for the exporter                                                |
 | `createdAt`                                                                                   | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) | :heavy_check_mark:                                                                            | N/A                                                                                           |
-| `driver`                                                                                      | *string*                                                                                      | :heavy_check_mark:                                                                            | N/A                                                                                           |
+| `driver`                                                                                      | *string*                                                                                      | :heavy_check_mark:                                                                            | Name of the exporter driver to use                                                            |
 | `id`                                                                                          | *string*                                                                                      | :heavy_check_mark:                                                                            | N/A                                                                                           |

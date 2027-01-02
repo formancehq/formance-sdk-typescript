@@ -10,7 +10,7 @@ let value: ConfigsResponse = {
     data: [
       {
         active: true,
-        createdAt: new Date("2026-10-03T22:31:06.964Z"),
+        createdAt: new Date("2027-10-04T00:28:07.888Z"),
         endpoint: "https://example.com",
         eventTypes: [
           "TYPE1",
@@ -18,7 +18,7 @@ let value: ConfigsResponse = {
         ],
         id: "12a4490a-393a-4397-99d6-0654e8a25ec4",
         secret: "V0bivxRWveaoz08afqjU6Ko/jwO0Cb+3",
-        updatedAt: new Date("2024-09-21T08:18:22.925Z"),
+        updatedAt: new Date("2025-09-22T02:31:03.963Z"),
       },
     ],
     hasMore: false,
@@ -30,4 +30,4 @@ let value: ConfigsResponse = {
 
 | Field                                                                                   | Type                                                                                    | Required                                                                                | Description                                                                             |
 | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| `cursor`                                                                                | [webhooks.ConfigsResponseCursor](../../../sdk/models/webhooks/configsresponsecursor.md) | :heavy_check_mark:                                                                      | N/A                                                                                     |
+| `cursor`                                                                                | [webhooks.ConfigsResponseCursor](../../../sdk/models/webhooks/configsresponsecursor.md) | :heavy_check_mark:                                                                      | Paginated cursor wrapping the list of configurations                                    |

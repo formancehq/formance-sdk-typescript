@@ -9,8 +9,8 @@ let value: V3Balance = {
   accountID: "<id>",
   asset: "<value>",
   balance: 814379n,
-  createdAt: new Date("2024-12-08T10:40:12.734Z"),
-  lastUpdatedAt: new Date("2024-07-01T02:45:23.699Z"),
+  createdAt: new Date("2025-12-09T03:10:17.102Z"),
+  lastUpdatedAt: new Date("2025-07-01T22:46:07.199Z"),
 };
 ```
 

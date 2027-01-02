@@ -8,7 +8,7 @@ import { V3ConnectorScheduleResponse } from "@formance/formance-sdk/sdk/models/p
 let value: V3ConnectorScheduleResponse = {
   data: {
     connectorID: "<value>",
-    createdAt: new Date("2026-11-27T17:15:53.591Z"),
+    createdAt: new Date("2027-11-27T18:00:56.006Z"),
     id: "<id>",
   },
 };

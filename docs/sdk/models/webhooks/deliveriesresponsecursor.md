@@ -1,5 +1,7 @@
 # DeliveriesResponseCursor
 
+Paginated cursor wrapping the list of deliveries
+
 ## Example Usage
 
 ```typescript
@@ -10,13 +12,13 @@ let value: DeliveriesResponseCursor = {
     {
       attemptCount: 628748,
       configID: "06747bcf-7f5e-47d6-b164-fc36fac4ae83",
-      createdAt: new Date("2024-12-21T02:54:18.842Z"),
+      createdAt: new Date("2025-12-21T19:07:43.897Z"),
       eventID: "<id>",
       eventType: "<value>",
       id: "cfefc239-3c57-4022-b609-a3f3da688944",
       replayGeneration: 227893,
       status: "succeeded",
-      updatedAt: new Date("2024-09-16T04:57:29.900Z"),
+      updatedAt: new Date("2025-09-16T23:16:56.096Z"),
     },
   ],
   hasMore: false,

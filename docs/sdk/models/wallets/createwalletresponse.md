@@ -7,7 +7,7 @@ import { CreateWalletResponse } from "@formance/formance-sdk/sdk/models/wallets"
 
 let value: CreateWalletResponse = {
   data: {
-    createdAt: new Date("2024-10-24T23:44:54.463Z"),
+    createdAt: new Date("2025-10-25T17:13:23.318Z"),
     id: "df033a16-3aef-4403-a376-a2bf12addd99",
     ledger: "<value>",
     metadata: {
@@ -22,4 +22,4 @@ let value: CreateWalletResponse = {
 
 | Field                                                   | Type                                                    | Required                                                | Description                                             |
 | ------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- |
-| `data`                                                  | [wallets.Wallet](../../../sdk/models/wallets/wallet.md) | :heavy_check_mark:                                      | N/A                                                     |
+| `data`                                                  | [wallets.Wallet](../../../sdk/models/wallets/wallet.md) | :heavy_check_mark:                                      | A wallet backed by a set of ledger accounts             |

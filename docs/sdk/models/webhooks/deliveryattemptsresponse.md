@@ -10,7 +10,7 @@ let value: DeliveryAttemptsResponse = {
     data: [
       {
         attemptNumber: 780139,
-        createdAt: new Date("2025-09-14T02:49:20.369Z"),
+        createdAt: new Date("2026-09-14T13:11:57.522Z"),
         deliveryID: "13164c8f-8fef-454a-b809-4146095d4fd7",
         endpoint: "https://dismal-giggle.name/",
         id: "ae1edf65-0c0e-487f-bd2e-ee55fd038ea7",
@@ -28,4 +28,4 @@ let value: DeliveryAttemptsResponse = {
 
 | Field                                                                                                     | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
 | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| `cursor`                                                                                                  | [webhooks.DeliveryAttemptsResponseCursor](../../../sdk/models/webhooks/deliveryattemptsresponsecursor.md) | :heavy_check_mark:                                                                                        | N/A                                                                                                       |
+| `cursor`                                                                                                  | [webhooks.DeliveryAttemptsResponseCursor](../../../sdk/models/webhooks/deliveryattemptsresponsecursor.md) | :heavy_check_mark:                                                                                        | Paginated cursor wrapping the list of delivery attempts                                                   |

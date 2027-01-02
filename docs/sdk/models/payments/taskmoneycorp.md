@@ -7,11 +7,11 @@ import { TaskMoneycorp } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: TaskMoneycorp = {
   connectorID: "<id>",
-  createdAt: new Date("2026-10-26T14:35:16.701Z"),
+  createdAt: new Date("2027-10-26T16:02:30.536Z"),
   descriptor: {},
   id: "dff360a4-38e4-4fed-acd7-718debb5724a",
   status: "FAILED",
-  updatedAt: new Date("2024-09-10T18:34:27.392Z"),
+  updatedAt: new Date("2025-09-11T13:01:01.856Z"),
 };
 ```
 

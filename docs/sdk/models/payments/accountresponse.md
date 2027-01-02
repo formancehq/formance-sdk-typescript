@@ -11,7 +11,7 @@ let value: AccountResponse = {
   data: {
     accountName: "<value>",
     connectorID: "<id>",
-    createdAt: new Date("2025-08-25T20:14:14.116Z"),
+    createdAt: new Date("2026-08-26T07:02:10.709Z"),
     defaultAsset: "<value>",
     defaultCurrency: "<value>",
     id: "<id>",

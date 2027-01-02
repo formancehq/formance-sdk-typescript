@@ -14,7 +14,7 @@ let value: GetWalletResponse = {
         },
       },
     },
-    createdAt: new Date("2026-10-11T19:41:39.583Z"),
+    createdAt: new Date("2027-10-11T21:28:19.127Z"),
     id: "ef0ebc4c-aaad-411c-842c-11045a66a52f",
     ledger: "<value>",
     metadata: {
@@ -29,4 +29,4 @@ let value: GetWalletResponse = {
 
 | Field                                                                           | Type                                                                            | Required                                                                        | Description                                                                     |
 | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| `data`                                                                          | [wallets.WalletWithBalances](../../../sdk/models/wallets/walletwithbalances.md) | :heavy_check_mark:                                                              | N/A                                                                             |
+| `data`                                                                          | [wallets.WalletWithBalances](../../../sdk/models/wallets/walletwithbalances.md) | :heavy_check_mark:                                                              | A wallet together with the funds it currently holds                             |

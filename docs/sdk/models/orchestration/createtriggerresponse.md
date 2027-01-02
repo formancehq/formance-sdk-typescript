@@ -7,7 +7,7 @@ import { CreateTriggerResponse } from "@formance/formance-sdk/sdk/models/orchest
 
 let value: CreateTriggerResponse = {
   data: {
-    createdAt: new Date("2026-01-15T18:25:31.828Z"),
+    createdAt: new Date("2027-01-16T02:05:41.379Z"),
     event: "<value>",
     id: "<id>",
     workflowID: "<id>",
@@ -19,4 +19,4 @@ let value: CreateTriggerResponse = {
 
 | Field                                                                 | Type                                                                  | Required                                                              | Description                                                           |
 | --------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| `data`                                                                | [orchestration.Trigger](../../../sdk/models/orchestration/trigger.md) | :heavy_check_mark:                                                    | N/A                                                                   |
+| `data`                                                                | [orchestration.Trigger](../../../sdk/models/orchestration/trigger.md) | :heavy_check_mark:                                                    | A rule that starts a workflow when a matching event arrives           |

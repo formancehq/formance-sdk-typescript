@@ -10,7 +10,7 @@ let value: V3ConnectorSchedulesCursorResponse = {
     data: [
       {
         connectorID: "<value>",
-        createdAt: new Date("2024-06-07T19:40:53.031Z"),
+        createdAt: new Date("2025-06-08T16:12:12.910Z"),
         id: "<id>",
       },
     ],

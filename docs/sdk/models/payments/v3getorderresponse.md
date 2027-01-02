@@ -9,7 +9,7 @@ let value: V3GetOrderResponse = {
   data: {
     baseQuantityOrdered: 822213n,
     connectorID: "<value>",
-    createdAt: new Date("2026-10-13T19:35:43.823Z"),
+    createdAt: new Date("2027-10-13T21:19:46.027Z"),
     destinationAsset: "<value>",
     direction: "UNKNOWN",
     id: "<id>",
@@ -19,7 +19,7 @@ let value: V3GetOrderResponse = {
     status: "PARTIALLY_FILLED",
     timeInForce: "IMMEDIATE_OR_CANCEL",
     type: "UNKNOWN",
-    updatedAt: new Date("2026-10-21T09:19:11.680Z"),
+    updatedAt: new Date("2027-10-21T10:53:16.979Z"),
   },
 };
 ```

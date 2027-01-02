@@ -8,7 +8,7 @@ import { BankAccountRelatedAccounts } from "@formance/formance-sdk/sdk/models/pa
 let value: BankAccountRelatedAccounts = {
   accountID: "<id>",
   connectorID: "<id>",
-  createdAt: new Date("2026-03-17T08:45:45.255Z"),
+  createdAt: new Date("2027-03-17T15:06:17.787Z"),
   id: "<id>",
   provider: "<value>",
 };

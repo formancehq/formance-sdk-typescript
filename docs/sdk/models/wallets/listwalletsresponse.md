@@ -9,7 +9,7 @@ let value: ListWalletsResponse = {
   cursor: {
     data: [
       {
-        createdAt: new Date("2025-10-25T04:47:20.887Z"),
+        createdAt: new Date("2026-10-25T14:15:59.463Z"),
         id: "c2f94309-9b1a-4cb6-b585-5a136e9e5174",
         ledger: "<value>",
         metadata: {
@@ -30,4 +30,4 @@ let value: ListWalletsResponse = {
 
 | Field                                                                                         | Type                                                                                          | Required                                                                                      | Description                                                                                   |
 | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| `cursor`                                                                                      | [wallets.ListWalletsResponseCursor](../../../sdk/models/wallets/listwalletsresponsecursor.md) | :heavy_check_mark:                                                                            | N/A                                                                                           |
+| `cursor`                                                                                      | [wallets.ListWalletsResponseCursor](../../../sdk/models/wallets/listwalletsresponsecursor.md) | :heavy_check_mark:                                                                            | Paginated cursor wrapping the list of wallets                                                 |

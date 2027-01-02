@@ -1,5 +1,7 @@
 # V2TransactionsCursorResponseCursor
 
+Paginated cursor wrapping the list of transactions
+
 ## Example Usage
 
 ```typescript
@@ -79,7 +81,7 @@ let value: V2TransactionsCursorResponseCursor = {
       },
       reference: "ref:001",
       reverted: true,
-      timestamp: new Date("2026-06-22T11:57:12.314Z"),
+      timestamp: new Date("2027-06-22T16:10:07.650Z"),
     },
   ],
   hasMore: false,

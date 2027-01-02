@@ -7,7 +7,7 @@ import { V3GetBankAccountResponse } from "@formance/formance-sdk/sdk/models/paym
 
 let value: V3GetBankAccountResponse = {
   data: {
-    createdAt: new Date("2025-01-14T00:28:34.103Z"),
+    createdAt: new Date("2026-01-14T16:10:35.167Z"),
     id: "<id>",
     name: "<value>",
   },

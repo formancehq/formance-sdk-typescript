@@ -8,7 +8,7 @@ import { V3GetConversionResponse } from "@formance/formance-sdk/sdk/models/payme
 let value: V3GetConversionResponse = {
   data: {
     connectorID: "<value>",
-    createdAt: new Date("2026-06-25T14:25:12.022Z"),
+    createdAt: new Date("2027-06-25T18:34:02.759Z"),
     destinationAsset: "<value>",
     id: "<id>",
     provider: "<value>",
@@ -16,7 +16,7 @@ let value: V3GetConversionResponse = {
     sourceAmount: 906994n,
     sourceAsset: "<value>",
     status: "UNKNOWN",
-    updatedAt: new Date("2024-11-03T20:29:35.101Z"),
+    updatedAt: new Date("2025-11-04T13:45:06.328Z"),
   },
 };
 ```

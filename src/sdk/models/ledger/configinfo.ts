@@ -8,10 +8,25 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { Config, Config$inboundSchema } from "./config.js";
 
+/**
+ * Configuration and version information for the ledger server
+ */
 export type ConfigInfo = {
+  /**
+   * Configuration the ledger server is running with
+   */
   config: Config;
+  /**
+   * Experimental feature flags enabled on this deployment
+   */
   experimentalFeatures?: Array<string> | undefined;
+  /**
+   * Name of the server serving the API
+   */
   server: string;
+  /**
+   * Version of the ledger service
+   */
   version: string;
 };
 

@@ -7,7 +7,7 @@ import { V2ReadTriggerResponse } from "@formance/formance-sdk/sdk/models/orchest
 
 let value: V2ReadTriggerResponse = {
   data: {
-    createdAt: new Date("2024-05-06T18:07:16.547Z"),
+    createdAt: new Date("2025-05-07T15:20:44.177Z"),
     event: "<value>",
     id: "<id>",
     workflowID: "<id>",
@@ -19,4 +19,4 @@ let value: V2ReadTriggerResponse = {
 
 | Field                                                                     | Type                                                                      | Required                                                                  | Description                                                               |
 | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| `data`                                                                    | [orchestration.V2Trigger](../../../sdk/models/orchestration/v2trigger.md) | :heavy_check_mark:                                                        | N/A                                                                       |
+| `data`                                                                    | [orchestration.V2Trigger](../../../sdk/models/orchestration/v2trigger.md) | :heavy_check_mark:                                                        | A rule that starts a workflow when a matching event arrives               |

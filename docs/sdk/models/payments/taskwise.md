@@ -7,11 +7,11 @@ import { TaskWise } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: TaskWise = {
   connectorID: "<id>",
-  createdAt: new Date("2025-10-15T10:07:14.906Z"),
+  createdAt: new Date("2026-10-15T19:48:44.290Z"),
   descriptor: {},
   id: "24a5d2b6-06be-4ce5-98c8-dd49a985ef0e",
   status: "TERMINATED",
-  updatedAt: new Date("2024-09-11T00:50:50.011Z"),
+  updatedAt: new Date("2025-09-11T19:17:03.871Z"),
 };
 ```
 

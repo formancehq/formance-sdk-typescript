@@ -14,7 +14,7 @@ import { V3Order } from "@formance/formance-sdk/sdk/models/payments";
 let value: V3Order = {
   baseQuantityOrdered: 76681n,
   connectorID: "<value>",
-  createdAt: new Date("2026-05-14T07:29:36.876Z"),
+  createdAt: new Date("2027-05-14T12:34:01.313Z"),
   destinationAsset: "<value>",
   direction: "SELL",
   id: "<id>",
@@ -24,7 +24,7 @@ let value: V3Order = {
   status: "PARTIALLY_FILLED",
   timeInForce: "IMMEDIATE_OR_CANCEL",
   type: "LIMIT",
-  updatedAt: new Date("2026-07-09T01:50:01.037Z"),
+  updatedAt: new Date("2027-07-09T05:41:09.467Z"),
 };
 ```
 

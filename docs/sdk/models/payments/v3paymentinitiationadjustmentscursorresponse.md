@@ -9,9 +9,9 @@ let value: V3PaymentInitiationAdjustmentsCursorResponse = {
   cursor: {
     data: [
       {
-        createdAt: new Date("2026-06-07T01:49:10.843Z"),
+        createdAt: new Date("2027-06-07T06:22:21.946Z"),
         id: "<id>",
-        status: "FAILED",
+        status: "NOT_INITIATED",
       },
     ],
     hasMore: false,

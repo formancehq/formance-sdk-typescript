@@ -6,7 +6,7 @@
 import { V3CreatePaymentAdjustmentRequest } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3CreatePaymentAdjustmentRequest = {
-  createdAt: new Date("2024-07-01T23:19:27.307Z"),
+  createdAt: new Date("2025-07-02T19:19:03.249Z"),
   reference: "<value>",
   status: "DISPUTE_WON",
 };

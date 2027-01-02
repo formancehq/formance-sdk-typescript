@@ -7,11 +7,11 @@ import { TaskModulr } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: TaskModulr = {
   connectorID: "<id>",
-  createdAt: new Date("2025-06-23T02:33:22.887Z"),
+  createdAt: new Date("2026-06-23T14:45:03.979Z"),
   descriptor: {},
   id: "b86ebf88-f7f3-4a90-850e-b08fe08de5a2",
   status: "PENDING",
-  updatedAt: new Date("2026-09-05T00:58:12.742Z"),
+  updatedAt: new Date("2027-09-05T03:33:11.745Z"),
 };
 ```
 

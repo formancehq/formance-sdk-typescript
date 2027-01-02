@@ -7,7 +7,7 @@ import { TransferInitiationAdjustments } from "@formance/formance-sdk/sdk/models
 
 let value: TransferInitiationAdjustments = {
   adjustmentID: "<id>",
-  createdAt: new Date("2025-02-11T03:16:34.696Z"),
+  createdAt: new Date("2026-02-11T18:21:39.262Z"),
   status: "REVERSED",
 };
 ```

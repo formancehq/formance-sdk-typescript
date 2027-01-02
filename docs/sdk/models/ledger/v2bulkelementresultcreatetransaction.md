@@ -78,7 +78,7 @@ let value: V2BulkElementResultCreateTransaction = {
     },
     reference: "ref:001",
     reverted: false,
-    timestamp: new Date("2024-01-30T18:49:02.529Z"),
+    timestamp: new Date("2025-01-30T18:09:54.589Z"),
   },
   logID: 778245,
   responseType: "CREATE_TRANSACTION",
@@ -87,8 +87,8 @@ let value: V2BulkElementResultCreateTransaction = {
 
 ## Fields
 
-| Field                                                               | Type                                                                | Required                                                            | Description                                                         |
-| ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| `data`                                                              | [ledger.V2Transaction](../../../sdk/models/ledger/v2transaction.md) | :heavy_check_mark:                                                  | N/A                                                                 |
-| `logID`                                                             | *number*                                                            | :heavy_check_mark:                                                  | N/A                                                                 |
-| `responseType`                                                      | *"CREATE_TRANSACTION"*                                              | :heavy_check_mark:                                                  | N/A                                                                 |
+| Field                                                                                                 | Type                                                                                                  | Required                                                                                              | Description                                                                                           |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `data`                                                                                                | [ledger.V2Transaction](../../../sdk/models/ledger/v2transaction.md)                                   | :heavy_check_mark:                                                                                    | A transaction recorded in the ledger, carrying its postings, metadata and both bi-temporal timestamps |
+| `logID`                                                                                               | *number*                                                                                              | :heavy_check_mark:                                                                                    | Identifier of the log entry produced by this element                                                  |
+| `responseType`                                                                                        | *"CREATE_TRANSACTION"*                                                                                | :heavy_check_mark:                                                                                    | The action this result corresponds to                                                                 |

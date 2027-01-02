@@ -7,7 +7,7 @@ import { V3GetPoolResponse } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3GetPoolResponse = {
   data: {
-    createdAt: new Date("2024-12-22T12:30:42.599Z"),
+    createdAt: new Date("2025-12-23T04:42:17.268Z"),
     id: "<id>",
     name: "<value>",
     poolAccounts: [

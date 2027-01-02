@@ -963,7 +963,7 @@ Show server information
 
 ### Example Usage
 
-<!-- UsageSnippet language="typescript" operationID="getInfo" method="get" path="/api/ledger/_info" -->
+<!-- UsageSnippet language="typescript" operationID="getInfo" method="get" path="/api/ledger/_info#ledger" -->
 ```typescript
 import { SDK } from "@formance/formance-sdk";
 

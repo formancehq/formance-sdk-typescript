@@ -9,7 +9,7 @@ import { V3Schedule } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3Schedule = {
   connectorID: "<value>",
-  createdAt: new Date("2025-10-15T12:12:09.859Z"),
+  createdAt: new Date("2026-10-15T21:53:32.404Z"),
   id: "<id>",
 };
 ```

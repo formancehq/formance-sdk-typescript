@@ -7,14 +7,14 @@ import { TaskStripe } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: TaskStripe = {
   connectorID: "<id>",
-  createdAt: new Date("2026-06-02T13:01:59.148Z"),
+  createdAt: new Date("2027-06-02T17:41:07.580Z"),
   descriptor: {
     account: "37017136",
     name: "<value>",
   },
   id: "d7bbcd3f-23c2-471c-b974-71bba572df56",
   status: "TERMINATED",
-  updatedAt: new Date("2026-08-06T15:33:18.930Z"),
+  updatedAt: new Date("2027-08-06T18:46:54.989Z"),
 };
 ```
 

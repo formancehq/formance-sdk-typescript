@@ -8,7 +8,13 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { LedgerStorage, LedgerStorage$inboundSchema } from "./ledgerstorage.js";
 
+/**
+ * Configuration the ledger server is running with
+ */
 export type Config = {
+  /**
+   * Storage backend the ledgers are held in
+   */
   storage: LedgerStorage;
 };
 

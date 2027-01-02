@@ -1,5 +1,7 @@
 # ConfigsResponseCursor
 
+Paginated cursor wrapping the list of configurations
+
 ## Example Usage
 
 ```typescript
@@ -9,7 +11,7 @@ let value: ConfigsResponseCursor = {
   data: [
     {
       active: true,
-      createdAt: new Date("2026-10-03T22:31:06.964Z"),
+      createdAt: new Date("2027-10-04T00:28:07.888Z"),
       endpoint: "https://example.com",
       eventTypes: [
         "TYPE1",
@@ -17,7 +19,7 @@ let value: ConfigsResponseCursor = {
       ],
       id: "12a4490a-393a-4397-99d6-0654e8a25ec4",
       secret: "V0bivxRWveaoz08afqjU6Ko/jwO0Cb+3",
-      updatedAt: new Date("2024-09-21T08:18:22.925Z"),
+      updatedAt: new Date("2025-09-22T02:31:03.963Z"),
     },
   ],
   hasMore: false,
@@ -29,4 +31,4 @@ let value: ConfigsResponseCursor = {
 | Field                                                                       | Type                                                                        | Required                                                                    | Description                                                                 | Example                                                                     |
 | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | `data`                                                                      | [webhooks.WebhooksConfig](../../../sdk/models/webhooks/webhooksconfig.md)[] | :heavy_check_mark:                                                          | N/A                                                                         |                                                                             |
-| `hasMore`                                                                   | *boolean*                                                                   | :heavy_check_mark:                                                          | N/A                                                                         | false                                                                       |
+| `hasMore`                                                                   | *boolean*                                                                   | :heavy_check_mark:                                                          | Whether further pages are available                                         | false                                                                       |

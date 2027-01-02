@@ -7,15 +7,16 @@ import { V2RunQueryRequestBody } from "@formance/formance-sdk/sdk/models/operati
 
 let value: V2RunQueryRequestBody = {
   params: {
-    resource: "transactions",
+    pageSize: 100,
+    sort: "id:desc",
   },
 };
 ```
 
 ## Fields
 
-| Field                    | Type                     | Required                 | Description              |
-| ------------------------ | ------------------------ | ------------------------ | ------------------------ |
-| `cursor`                 | *string*                 | :heavy_minus_sign:       | N/A                      |
-| `params`                 | *ledger.V2QueryParams*   | :heavy_minus_sign:       | N/A                      |
-| `vars`                   | Record<string, *string*> | :heavy_minus_sign:       | N/A                      |
+| Field                                                                                                                  | Type                                                                                                                   | Required                                                                                                               | Description                                                                                                            |
+| ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `cursor`                                                                                                               | *string*                                                                                                               | :heavy_minus_sign:                                                                                                     | N/A                                                                                                                    |
+| `params`                                                                                                               | [ledger.V2RunQueryParams](../../../sdk/models/ledger/v2runqueryparams.md)                                              | :heavy_minus_sign:                                                                                                     | Parameter overrides applied when running a query template. `insertionDate` and `groupBy` only apply to volume queries. |
+| `vars`                                                                                                                 | Record<string, *string*>                                                                                               | :heavy_minus_sign:                                                                                                     | N/A                                                                                                                    |

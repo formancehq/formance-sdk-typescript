@@ -8,10 +8,10 @@ An asynchronous unit of work, tracking an operation that completes in the backgr
 import { V3Task } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3Task = {
-  createdAt: new Date("2024-07-20T21:21:34.912Z"),
+  createdAt: new Date("2025-07-21T16:56:19.497Z"),
   id: "<id>",
   status: "FAILED",
-  updatedAt: new Date("2026-10-24T17:33:09.488Z"),
+  updatedAt: new Date("2027-10-24T19:02:51.249Z"),
 };
 ```
 

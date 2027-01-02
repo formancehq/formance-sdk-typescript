@@ -11,7 +11,7 @@ let value: V3ConversionsCursorResponseCursor = {
   data: [
     {
       connectorID: "<value>",
-      createdAt: new Date("2026-08-15T11:32:15.751Z"),
+      createdAt: new Date("2027-08-15T14:34:15.518Z"),
       destinationAsset: "<value>",
       id: "<id>",
       provider: "<value>",
@@ -19,7 +19,7 @@ let value: V3ConversionsCursorResponseCursor = {
       sourceAmount: 410282n,
       sourceAsset: "<value>",
       status: "FAILED",
-      updatedAt: new Date("2024-05-19T04:15:04.336Z"),
+      updatedAt: new Date("2025-05-20T01:12:12.708Z"),
     },
   ],
   hasMore: false,

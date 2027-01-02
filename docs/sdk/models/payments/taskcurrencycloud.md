@@ -7,11 +7,11 @@ import { TaskCurrencyCloud } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: TaskCurrencyCloud = {
   connectorID: "<id>",
-  createdAt: new Date("2024-03-22T19:21:05.320Z"),
+  createdAt: new Date("2025-03-23T17:33:36.355Z"),
   descriptor: {},
   id: "94e1d644-1360-4a9f-b0c4-90fec3355365",
   status: "ACTIVE",
-  updatedAt: new Date("2026-12-30T14:54:09.236Z"),
+  updatedAt: new Date("2027-12-30T14:55:57.950Z"),
 };
 ```
 

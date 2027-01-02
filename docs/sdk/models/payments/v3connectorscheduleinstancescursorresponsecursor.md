@@ -11,11 +11,11 @@ let value: V3ConnectorScheduleInstancesCursorResponseCursor = {
   data: [
     {
       connectorID: "<value>",
-      createdAt: new Date("2025-01-21T16:01:21.394Z"),
+      createdAt: new Date("2026-01-22T07:33:19.567Z"),
       id: "<id>",
       scheduleID: "<id>",
       terminated: false,
-      updatedAt: new Date("2026-03-29T01:12:39.596Z"),
+      updatedAt: new Date("2027-03-29T07:17:50.946Z"),
     },
   ],
   hasMore: false,

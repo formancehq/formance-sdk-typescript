@@ -1,5 +1,7 @@
 # V2LogsCursorResponseCursor
 
+Paginated cursor wrapping the list of logs
+
 ## Example Usage
 
 ```typescript
@@ -30,7 +32,7 @@ let value: V2LogsCursorResponseCursor = {
           timestamp: new Date("2024-01-15T10:30:00Z"),
         },
       },
-      date: new Date("2025-08-06T09:47:07.312Z"),
+      date: new Date("2026-08-06T21:00:36.046Z"),
       hash: "9ee060170400f556b7e1575cb13f9db004f150a08355c7431c62bc639166431e",
       id: 1234n,
       schemaVersion: "v1.0.0",

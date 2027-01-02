@@ -9,7 +9,7 @@ import { V2CreatePipelineResponse } from "@formance/formance-sdk/sdk/models/ledg
 
 let value: V2CreatePipelineResponse = {
   data: {
-    createdAt: new Date("2024-07-09T05:28:22.197Z"),
+    createdAt: new Date("2025-07-10T01:18:26.118Z"),
     exporterID: "<id>",
     id: "<id>",
     ledger: "<value>",

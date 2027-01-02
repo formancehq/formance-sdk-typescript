@@ -13,7 +13,7 @@ let value: AccountsCursor = {
       {
         accountName: "<value>",
         connectorID: "<id>",
-        createdAt: new Date("2025-11-09T04:37:38.058Z"),
+        createdAt: new Date("2026-11-09T13:46:34.684Z"),
         defaultAsset: "<value>",
         defaultCurrency: "<value>",
         id: "<id>",

@@ -10,7 +10,7 @@ import { BankAccountResponse } from "@formance/formance-sdk/sdk/models/payments"
 let value: BankAccountResponse = {
   data: {
     country: "Sweden",
-    createdAt: new Date("2025-03-16T06:17:20.627Z"),
+    createdAt: new Date("2026-03-16T20:38:53.838Z"),
     id: "<id>",
     name: "<value>",
   },

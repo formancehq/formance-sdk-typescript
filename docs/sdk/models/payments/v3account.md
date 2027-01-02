@@ -9,7 +9,7 @@ import { V3Account } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3Account = {
   connectorID: "<value>",
-  createdAt: new Date("2025-11-04T02:49:38.518Z"),
+  createdAt: new Date("2026-11-04T12:05:15.217Z"),
   id: "<id>",
   provider: "<value>",
   raw: {

@@ -14,7 +14,7 @@ import { V3Conversion } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3Conversion = {
   connectorID: "<value>",
-  createdAt: new Date("2024-08-14T06:00:42.216Z"),
+  createdAt: new Date("2025-08-15T01:03:26.412Z"),
   destinationAsset: "<value>",
   id: "<id>",
   provider: "<value>",
@@ -22,7 +22,7 @@ let value: V3Conversion = {
   sourceAmount: 923904n,
   sourceAsset: "<value>",
   status: "FAILED",
-  updatedAt: new Date("2026-04-30T00:08:20.274Z"),
+  updatedAt: new Date("2027-04-30T05:31:32.518Z"),
 };
 ```
 

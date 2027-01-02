@@ -11,13 +11,13 @@ let value: V3PaymentInitiation = {
   amount: 321409n,
   asset: "<value>",
   connectorID: "<value>",
-  createdAt: new Date("2025-11-23T00:31:39.339Z"),
+  createdAt: new Date("2026-11-23T09:22:25.781Z"),
   description: "tusk regarding spear newsletter bah gosh",
   id: "<id>",
   provider: "<value>",
   reference: "<value>",
-  scheduledAt: new Date("2024-09-01T23:09:00.874Z"),
-  status: "UNKNOWN",
+  scheduledAt: new Date("2025-09-02T17:47:09.796Z"),
+  status: "WAITING_FOR_VALIDATION",
   type: "PAYOUT",
 };
 ```

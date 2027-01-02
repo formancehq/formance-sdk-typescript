@@ -1,5 +1,7 @@
 # V2LedgerListResponseCursor
 
+Paginated cursor wrapping the list of ledgers
+
 ## Example Usage
 
 ```typescript
@@ -8,7 +10,7 @@ import { V2LedgerListResponseCursor } from "@formance/formance-sdk/sdk/models/le
 let value: V2LedgerListResponseCursor = {
   data: [
     {
-      addedAt: new Date("2024-09-27T22:39:47.167Z"),
+      addedAt: new Date("2025-09-28T16:43:48.055Z"),
       bucket: "<value>",
       metadata: {
         "admin": "true",

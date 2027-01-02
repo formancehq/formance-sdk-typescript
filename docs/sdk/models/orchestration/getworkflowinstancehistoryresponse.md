@@ -12,7 +12,7 @@ let value: GetWorkflowInstanceHistoryResponse = {
         event: "<value>",
       },
       name: "<value>",
-      startedAt: new Date("2025-10-07T03:35:37.426Z"),
+      startedAt: new Date("2026-10-07T13:27:58.907Z"),
       terminated: false,
     },
   ],
@@ -23,4 +23,4 @@ let value: GetWorkflowInstanceHistoryResponse = {
 
 | Field                                                                                                   | Type                                                                                                    | Required                                                                                                | Description                                                                                             |
 | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| `data`                                                                                                  | [orchestration.WorkflowInstanceHistory](../../../sdk/models/orchestration/workflowinstancehistory.md)[] | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
+| `data`                                                                                                  | [orchestration.WorkflowInstanceHistory](../../../sdk/models/orchestration/workflowinstancehistory.md)[] | :heavy_check_mark:                                                                                      | Per-stage history of a workflow run                                                                     |

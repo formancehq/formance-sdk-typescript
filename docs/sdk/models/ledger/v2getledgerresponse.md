@@ -7,7 +7,7 @@ import { V2GetLedgerResponse } from "@formance/formance-sdk/sdk/models/ledger";
 
 let value: V2GetLedgerResponse = {
   data: {
-    addedAt: new Date("2024-03-07T06:18:27.028Z"),
+    addedAt: new Date("2025-03-08T04:51:23.390Z"),
     bucket: "<value>",
     metadata: {
       "admin": "true",
@@ -21,4 +21,4 @@ let value: V2GetLedgerResponse = {
 
 | Field                                                     | Type                                                      | Required                                                  | Description                                               |
 | --------------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------- |
-| `data`                                                    | [ledger.V2Ledger](../../../sdk/models/ledger/v2ledger.md) | :heavy_check_mark:                                        | N/A                                                       |
+| `data`                                                    | [ledger.V2Ledger](../../../sdk/models/ledger/v2ledger.md) | :heavy_check_mark:                                        | A ledger and its configuration                            |

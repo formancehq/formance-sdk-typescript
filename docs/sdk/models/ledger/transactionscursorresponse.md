@@ -50,7 +50,7 @@ let value: TransactionsCursorResponse = {
           },
         },
         reference: "ref:001",
-        timestamp: new Date("2024-08-26T16:16:15.405Z"),
+        timestamp: new Date("2025-08-27T11:02:39.917Z"),
         txid: 837007n,
       },
     ],
@@ -66,4 +66,4 @@ let value: TransactionsCursorResponse = {
 
 | Field                                                                                                     | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
 | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| `cursor`                                                                                                  | [ledger.TransactionsCursorResponseCursor](../../../sdk/models/ledger/transactionscursorresponsecursor.md) | :heavy_check_mark:                                                                                        | N/A                                                                                                       |
+| `cursor`                                                                                                  | [ledger.TransactionsCursorResponseCursor](../../../sdk/models/ledger/transactionscursorresponsecursor.md) | :heavy_check_mark:                                                                                        | Paginated cursor wrapping the list of transactions                                                        |

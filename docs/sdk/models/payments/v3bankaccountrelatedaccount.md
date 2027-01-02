@@ -7,7 +7,7 @@ import { V3BankAccountRelatedAccount } from "@formance/formance-sdk/sdk/models/p
 
 let value: V3BankAccountRelatedAccount = {
   accountID: "<id>",
-  createdAt: new Date("2026-09-07T00:32:30.281Z"),
+  createdAt: new Date("2027-09-07T03:04:53.027Z"),
 };
 ```
 

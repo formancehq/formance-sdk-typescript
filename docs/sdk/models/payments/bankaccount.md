@@ -9,7 +9,7 @@ import { BankAccount } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: BankAccount = {
   country: "Moldova",
-  createdAt: new Date("2024-04-15T09:09:38.246Z"),
+  createdAt: new Date("2025-04-16T06:51:10.784Z"),
   id: "<id>",
   name: "<value>",
 };

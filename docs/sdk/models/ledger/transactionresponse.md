@@ -48,7 +48,7 @@ let value: TransactionResponse = {
       },
     },
     reference: "ref:001",
-    timestamp: new Date("2024-12-30T14:12:54.438Z"),
+    timestamp: new Date("2025-12-31T06:13:52.856Z"),
     txid: 811899n,
   },
 };
@@ -56,6 +56,6 @@ let value: TransactionResponse = {
 
 ## Fields
 
-| Field                                                           | Type                                                            | Required                                                        | Description                                                     |
-| --------------------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------------- |
-| `data`                                                          | [ledger.Transaction](../../../sdk/models/ledger/transaction.md) | :heavy_check_mark:                                              | N/A                                                             |
+| Field                                                                    | Type                                                                     | Required                                                                 | Description                                                              |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| `data`                                                                   | [ledger.Transaction](../../../sdk/models/ledger/transaction.md)          | :heavy_check_mark:                                                       | A transaction recorded in the ledger, carrying its postings and metadata |

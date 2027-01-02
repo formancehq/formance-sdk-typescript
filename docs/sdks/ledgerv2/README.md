@@ -1425,9 +1425,10 @@ run();
 
 ### Errors
 
-| Error Type      | Status Code     | Content Type    |
-| --------------- | --------------- | --------------- |
-| errors.SDKError | 4XX, 5XX        | \*/\*           |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| ledger.ErrorsV2ErrorResponse | default                      | application/json             |
+| errors.SDKError              | 4XX, 5XX                     | \*/\*                        |
 
 ## getAccount
 
@@ -2408,9 +2409,7 @@ async function run() {
       },
       queries: {
         "key": {
-          params: {
-            resource: "volumes",
-          },
+          resource: "volumes",
         },
       },
     },
@@ -2455,9 +2454,7 @@ async function run() {
       },
       queries: {
         "key": {
-          params: {
-            resource: "volumes",
-          },
+          resource: "volumes",
         },
       },
     },
@@ -3392,7 +3389,8 @@ async function run() {
   const result = await sdk.ledger.v2.runQuery({
     requestBody: {
       params: {
-        resource: "volumes",
+        pageSize: 100,
+        sort: "id:desc",
       },
     },
     cursor: "aHR0cHM6Ly9nLnBhZ2UvTmVrby1SYW1lbj9zaGFyZQ==",
@@ -3430,7 +3428,8 @@ async function run() {
   const res = await ledgerV2RunQuery(sdk, {
     requestBody: {
       params: {
-        resource: "volumes",
+        pageSize: 100,
+        sort: "id:desc",
       },
     },
     cursor: "aHR0cHM6Ly9nLnBhZ2UvTmVrby1SYW1lbj9zaGFyZQ==",

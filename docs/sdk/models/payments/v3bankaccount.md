@@ -8,7 +8,7 @@ A bank account registered with Formance and forwardable to connectors
 import { V3BankAccount } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3BankAccount = {
-  createdAt: new Date("2025-05-24T03:55:34.117Z"),
+  createdAt: new Date("2026-05-24T16:46:35.673Z"),
   id: "<id>",
   name: "<value>",
 };

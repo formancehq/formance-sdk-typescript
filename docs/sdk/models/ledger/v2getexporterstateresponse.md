@@ -10,7 +10,7 @@ import { V2GetExporterStateResponse } from "@formance/formance-sdk/sdk/models/le
 let value: V2GetExporterStateResponse = {
   data: {
     config: {},
-    createdAt: new Date("2025-02-25T08:59:13.237Z"),
+    createdAt: new Date("2026-02-25T23:45:35.396Z"),
     driver: "<value>",
     id: "<id>",
   },

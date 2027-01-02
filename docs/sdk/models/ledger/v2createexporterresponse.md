@@ -10,7 +10,7 @@ import { V2CreateExporterResponse } from "@formance/formance-sdk/sdk/models/ledg
 let value: V2CreateExporterResponse = {
   data: {
     config: {},
-    createdAt: new Date("2025-02-25T08:59:13.237Z"),
+    createdAt: new Date("2026-02-25T23:45:35.396Z"),
     driver: "<value>",
     id: "<id>",
   },

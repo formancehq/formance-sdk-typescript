@@ -6,9 +6,9 @@
 import { V3PaymentInitiationAdjustment } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3PaymentInitiationAdjustment = {
-  createdAt: new Date("2025-04-10T01:26:00.815Z"),
+  createdAt: new Date("2026-04-10T15:14:59.172Z"),
   id: "<id>",
-  status: "REVERSE_PROCESSING",
+  status: "REJECTED",
 };
 ```
 

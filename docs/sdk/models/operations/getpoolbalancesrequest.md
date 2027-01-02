@@ -6,7 +6,7 @@
 import { GetPoolBalancesRequest } from "@formance/formance-sdk/sdk/models/operations";
 
 let value: GetPoolBalancesRequest = {
-  at: new Date("2026-03-04T06:23:55.517Z"),
+  at: new Date("2027-03-04T13:01:40.631Z"),
   poolId: "XXX",
 };
 ```

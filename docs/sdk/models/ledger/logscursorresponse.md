@@ -10,7 +10,7 @@ let value: LogsCursorResponse = {
     data: [
       {
         data: {},
-        date: new Date("2026-11-01T10:53:26.569Z"),
+        date: new Date("2027-11-01T12:12:59.556Z"),
         hash:
           "9ee060170400f556b7e1575cb13f9db004f150a08355c7431c62bc639166431e",
         id: 1234,
@@ -29,4 +29,4 @@ let value: LogsCursorResponse = {
 
 | Field                                                                                     | Type                                                                                      | Required                                                                                  | Description                                                                               |
 | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| `cursor`                                                                                  | [ledger.LogsCursorResponseCursor](../../../sdk/models/ledger/logscursorresponsecursor.md) | :heavy_check_mark:                                                                        | N/A                                                                                       |
+| `cursor`                                                                                  | [ledger.LogsCursorResponseCursor](../../../sdk/models/ledger/logscursorresponsecursor.md) | :heavy_check_mark:                                                                        | Paginated cursor wrapping the list of logs                                                |

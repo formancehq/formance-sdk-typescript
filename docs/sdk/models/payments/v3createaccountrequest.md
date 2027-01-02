@@ -8,7 +8,7 @@ import { V3CreateAccountRequest } from "@formance/formance-sdk/sdk/models/paymen
 let value: V3CreateAccountRequest = {
   accountName: "<value>",
   connectorID: "<value>",
-  createdAt: new Date("2026-01-20T05:59:45.636Z"),
+  createdAt: new Date("2027-01-20T13:34:01.853Z"),
   reference: "<value>",
   type: "INTERNAL",
 };

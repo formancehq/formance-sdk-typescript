@@ -78,13 +78,13 @@ let value: V2GetTransactionResponse = {
     },
     reference: "ref:001",
     reverted: false,
-    timestamp: new Date("2024-01-30T18:49:02.529Z"),
+    timestamp: new Date("2025-01-30T18:09:54.589Z"),
   },
 };
 ```
 
 ## Fields
 
-| Field                                                               | Type                                                                | Required                                                            | Description                                                         |
-| ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| `data`                                                              | [ledger.V2Transaction](../../../sdk/models/ledger/v2transaction.md) | :heavy_check_mark:                                                  | N/A                                                                 |
+| Field                                                                                                 | Type                                                                                                  | Required                                                                                              | Description                                                                                           |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `data`                                                                                                | [ledger.V2Transaction](../../../sdk/models/ledger/v2transaction.md)                                   | :heavy_check_mark:                                                                                    | A transaction recorded in the ledger, carrying its postings, metadata and both bi-temporal timestamps |

@@ -72,7 +72,7 @@ async function $do(
     APICall,
   ]
 > {
-  const path = pathToFunc("/api/ledger/_info")();
+  const path = pathToFunc("/api/ledger/_info#ledger")();
 
   const headers = new Headers(compactMap({
     Accept: "application/json",

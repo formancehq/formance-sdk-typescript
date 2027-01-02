@@ -8,7 +8,7 @@ An end user on whose behalf payments and open banking connections are made
 import { V3PaymentServiceUser } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3PaymentServiceUser = {
-  createdAt: new Date("2026-09-30T03:09:54.430Z"),
+  createdAt: new Date("2027-09-30T05:11:55.420Z"),
   id: "<id>",
   name: "<value>",
 };

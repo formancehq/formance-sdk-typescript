@@ -9,9 +9,9 @@ let value: AccountBalance = {
   accountId: "<id>",
   asset: "<value>",
   balance: 224648n,
-  createdAt: new Date("2026-12-26T11:34:56.681Z"),
+  createdAt: new Date("2027-12-26T11:42:11.629Z"),
   currency: "Lari",
-  lastUpdatedAt: new Date("2026-10-20T04:09:28.596Z"),
+  lastUpdatedAt: new Date("2027-10-20T05:45:09.683Z"),
 };
 ```
 

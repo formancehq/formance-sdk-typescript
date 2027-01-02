@@ -7,7 +7,7 @@ import { V3Connector } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: V3Connector = {
   config: {},
-  createdAt: new Date("2025-04-23T06:32:34.973Z"),
+  createdAt: new Date("2026-04-23T20:04:11.730Z"),
   id: "<id>",
   name: "<value>",
   provider: "<value>",

@@ -10,9 +10,9 @@ let value: GetWorkflowResponse = {
     config: {
       stages: [],
     },
-    createdAt: new Date("2026-08-13T17:35:58.193Z"),
+    createdAt: new Date("2027-08-13T20:40:15.713Z"),
     id: "<id>",
-    updatedAt: new Date("2025-06-18T23:26:47.377Z"),
+    updatedAt: new Date("2026-06-19T11:43:54.013Z"),
   },
 };
 ```
@@ -21,4 +21,4 @@ let value: GetWorkflowResponse = {
 
 | Field                                                                   | Type                                                                    | Required                                                                | Description                                                             |
 | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| `data`                                                                  | [orchestration.Workflow](../../../sdk/models/orchestration/workflow.md) | :heavy_check_mark:                                                      | N/A                                                                     |
+| `data`                                                                  | [orchestration.Workflow](../../../sdk/models/orchestration/workflow.md) | :heavy_check_mark:                                                      | A workflow definition and the stages it runs                            |

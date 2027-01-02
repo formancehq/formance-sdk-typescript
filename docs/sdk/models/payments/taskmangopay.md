@@ -7,11 +7,11 @@ import { TaskMangoPay } from "@formance/formance-sdk/sdk/models/payments";
 
 let value: TaskMangoPay = {
   connectorID: "<id>",
-  createdAt: new Date("2024-08-27T04:19:31.382Z"),
+  createdAt: new Date("2025-08-27T23:05:16.299Z"),
   descriptor: {},
   id: "11a2a6b7-9dfb-4794-b72f-853301575ec3",
   status: "ACTIVE",
-  updatedAt: new Date("2025-10-30T17:43:24.588Z"),
+  updatedAt: new Date("2026-10-31T03:04:46.518Z"),
 };
 ```
 

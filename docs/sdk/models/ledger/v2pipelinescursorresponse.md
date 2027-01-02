@@ -11,7 +11,7 @@ let value: V2PipelinesCursorResponse = {
   cursor: {
     data: [
       {
-        createdAt: new Date("2025-03-21T08:54:33.486Z"),
+        createdAt: new Date("2026-03-21T23:09:23.930Z"),
         exporterID: "<id>",
         id: "<id>",
         ledger: "<value>",
@@ -29,4 +29,4 @@ let value: V2PipelinesCursorResponse = {
 
 | Field                                                                                                   | Type                                                                                                    | Required                                                                                                | Description                                                                                             |
 | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| `cursor`                                                                                                | [ledger.V2PipelinesCursorResponseCursor](../../../sdk/models/ledger/v2pipelinescursorresponsecursor.md) | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
+| `cursor`                                                                                                | [ledger.V2PipelinesCursorResponseCursor](../../../sdk/models/ledger/v2pipelinescursorresponsecursor.md) | :heavy_check_mark:                                                                                      | Paginated cursor wrapping the list of pipelines                                                         |

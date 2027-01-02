@@ -10,7 +10,7 @@ import { Account } from "@formance/formance-sdk/sdk/models/payments";
 let value: Account = {
   accountName: "<value>",
   connectorID: "<id>",
-  createdAt: new Date("2026-01-17T18:22:24.834Z"),
+  createdAt: new Date("2027-01-18T01:59:56.891Z"),
   defaultAsset: "<value>",
   defaultCurrency: "<value>",
   id: "<id>",

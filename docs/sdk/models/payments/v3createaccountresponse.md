@@ -8,7 +8,7 @@ import { V3CreateAccountResponse } from "@formance/formance-sdk/sdk/models/payme
 let value: V3CreateAccountResponse = {
   data: {
     connectorID: "<value>",
-    createdAt: new Date("2026-10-23T12:24:43.460Z"),
+    createdAt: new Date("2027-10-23T13:56:00.939Z"),
     id: "<id>",
     provider: "<value>",
     raw: {

@@ -1,5 +1,7 @@
 # V2WorkflowInstanceHistoryStageOutput
 
+Result an activity returned, keyed by activity name
+
 ## Example Usage
 
 ```typescript
@@ -14,7 +16,7 @@ let value: V2WorkflowInstanceHistoryStageOutput = {
         },
         postings: [],
         reference: "ref:001",
-        timestamp: new Date("2026-03-28T10:26:16.538Z"),
+        timestamp: new Date("2027-03-28T16:32:16.414Z"),
         txid: 910526n,
       },
     ],
@@ -56,7 +58,7 @@ let value: V2WorkflowInstanceHistoryStageOutput = {
       adjustments: [],
       asset: "USD",
       connectorID: "<id>",
-      createdAt: new Date("2026-06-20T02:05:25.894Z"),
+      createdAt: new Date("2027-06-20T06:21:31.290Z"),
       destinationAccountID: "<id>",
       id: "XXX",
       initialAmount: 100n,
@@ -83,11 +85,11 @@ let value: V2WorkflowInstanceHistoryStageOutput = {
 
 ## Fields
 
-| Field                                                                                                         | Type                                                                                                          | Required                                                                                                      | Description                                                                                                   |
-| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| `createTransaction`                                                                                           | [orchestration.V2CreateTransactionResponse](../../../sdk/models/orchestration/v2createtransactionresponse.md) | :heavy_minus_sign:                                                                                            | N/A                                                                                                           |
-| `debitWallet`                                                                                                 | [orchestration.V2DebitWalletResponse](../../../sdk/models/orchestration/v2debitwalletresponse.md)             | :heavy_minus_sign:                                                                                            | N/A                                                                                                           |
-| `getAccount`                                                                                                  | [orchestration.V2AccountResponse](../../../sdk/models/orchestration/v2accountresponse.md)                     | :heavy_minus_sign:                                                                                            | N/A                                                                                                           |
-| `getPayment`                                                                                                  | [orchestration.V2PaymentResponse](../../../sdk/models/orchestration/v2paymentresponse.md)                     | :heavy_minus_sign:                                                                                            | N/A                                                                                                           |
-| `getWallet`                                                                                                   | [orchestration.V2GetWalletResponse](../../../sdk/models/orchestration/v2getwalletresponse.md)                 | :heavy_minus_sign:                                                                                            | N/A                                                                                                           |
-| `listWallets`                                                                                                 | [orchestration.V2ListWalletsResponse](../../../sdk/models/orchestration/v2listwalletsresponse.md)             | :heavy_minus_sign:                                                                                            | N/A                                                                                                           |
+| Field                                                                                                                     | Type                                                                                                                      | Required                                                                                                                  | Description                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `createTransaction`                                                                                                       | [orchestration.V2ActivityCreateTransactionOutput](../../../sdk/models/orchestration/v2activitycreatetransactionoutput.md) | :heavy_minus_sign:                                                                                                        | Result of the activity that writes a transaction to a ledger                                                              |
+| `debitWallet`                                                                                                             | [orchestration.V2ActivityDebitWalletOutput](../../../sdk/models/orchestration/v2activitydebitwalletoutput.md)             | :heavy_minus_sign:                                                                                                        | Result of the activity that debits a wallet                                                                               |
+| `getAccount`                                                                                                              | [orchestration.V2ActivityGetAccountOutput](../../../sdk/models/orchestration/v2activitygetaccountoutput.md)               | :heavy_minus_sign:                                                                                                        | Result of the activity that reads a ledger account                                                                        |
+| `getPayment`                                                                                                              | [orchestration.V2ActivityGetPaymentOutput](../../../sdk/models/orchestration/v2activitygetpaymentoutput.md)               | :heavy_minus_sign:                                                                                                        | Result of the activity that reads a payment                                                                               |
+| `getWallet`                                                                                                               | [orchestration.V2ActivityGetWalletOutput](../../../sdk/models/orchestration/v2activitygetwalletoutput.md)                 | :heavy_minus_sign:                                                                                                        | Result of the activity that reads a wallet                                                                                |
+| `listWallets`                                                                                                             | [orchestration.V2ListWalletsResponse](../../../sdk/models/orchestration/v2listwalletsresponse.md)                         | :heavy_minus_sign:                                                                                                        | A page of wallets                                                                                                         |

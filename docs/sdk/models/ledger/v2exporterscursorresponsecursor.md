@@ -1,5 +1,7 @@
 # V2ExportersCursorResponseCursor
 
+Paginated cursor wrapping the list of exporters
+
 ## Example Usage
 
 ```typescript
@@ -13,7 +15,7 @@ let value: V2ExportersCursorResponseCursor = {
         "key1": "<value>",
         "key2": "<value>",
       },
-      createdAt: new Date("2024-01-02T05:53:06.277Z"),
+      createdAt: new Date("2025-01-02T05:51:28.114Z"),
       driver: "<value>",
       id: "<id>",
     },
